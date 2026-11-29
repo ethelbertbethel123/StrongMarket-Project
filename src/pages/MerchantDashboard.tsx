@@ -77,7 +77,7 @@ export default function MerchantDashboard() {
     try {
       const formData = new FormData();
       formData.append("file", file);
-      formData.append("upload_preset", "strongmarket");
+      formData.append("upload_preset", "chilvo_unsigned");
       const res = await fetch(`https://api.cloudinary.com/v1_1/hvssq0f/image/upload`, {
         method: "POST",
         body: formData,
